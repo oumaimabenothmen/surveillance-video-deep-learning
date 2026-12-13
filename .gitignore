@@ -1,0 +1,12 @@
+photos_visages/
+captures/
+surveillance.db
+modeles/empreintes_visages.npz
+modele_visages.yml
+demo/
+__pycache__/
+*.pyc
+modeles/tatouage_dl_sauvegarde.pth
+BSDS500-master/
+resultats_tests/photos_test/
+modeles/face_recognition_sface_2021dec.onnx

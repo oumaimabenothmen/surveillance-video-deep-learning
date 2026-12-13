@@ -1,0 +1,88 @@
+{
+  "date": "2026-05-02 10:36:52",
+  "eer_seuil": 60,
+  "eer_valeur": 0.0,
+  "seuil_systeme": 80,
+  "metriques_par_seuil": {
+    "40": {
+      "seuil": 40,
+      "FAR": 0.0,
+      "FRR": 100.0,
+      "precision": 66.67,
+      "faux_acceptes": 0,
+      "faux_rejets": 20,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    },
+    "50": {
+      "seuil": 50,
+      "FAR": 0.0,
+      "FRR": 90.0,
+      "precision": 70.0,
+      "faux_acceptes": 0,
+      "faux_rejets": 18,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    },
+    "60": {
+      "seuil": 60,
+      "FAR": 0.0,
+      "FRR": 0.0,
+      "precision": 100.0,
+      "faux_acceptes": 0,
+      "faux_rejets": 0,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    },
+    "70": {
+      "seuil": 70,
+      "FAR": 85.0,
+      "FRR": 0.0,
+      "precision": 43.33,
+      "faux_acceptes": 34,
+      "faux_rejets": 0,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    },
+    "80": {
+      "seuil": 80,
+      "FAR": 100.0,
+      "FRR": 0.0,
+      "precision": 33.33,
+      "faux_acceptes": 40,
+      "faux_rejets": 0,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    },
+    "90": {
+      "seuil": 90,
+      "FAR": 100.0,
+      "FRR": 0.0,
+      "precision": 33.33,
+      "faux_acceptes": 40,
+      "faux_rejets": 0,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    },
+    "100": {
+      "seuil": 100,
+      "FAR": 100.0,
+      "FRR": 0.0,
+      "precision": 33.33,
+      "faux_acceptes": 40,
+      "faux_rejets": 0,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    },
+    "120": {
+      "seuil": 120,
+      "FAR": 100.0,
+      "FRR": 0.0,
+      "precision": 33.33,
+      "faux_acceptes": 40,
+      "faux_rejets": 0,
+      "nb_inconnus": 40,
+      "nb_autorises": 20
+    }
+  }
+}

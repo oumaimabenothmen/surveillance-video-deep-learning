@@ -1,0 +1,153 @@
+{
+  "date": "2026-05-02 10:57:41",
+  "image_reference": "captures\\capture_autorise_20260428_203039.png",
+  "attaque_jpeg": [
+    {
+      "qualite": 95,
+      "ber": 1.0,
+      "psnr": 45.05,
+      "survie": false,
+      "message_extrait": null
+    },
+    {
+      "qualite": 90,
+      "ber": 1.0,
+      "psnr": 42.74,
+      "survie": false,
+      "message_extrait": null
+    },
+    {
+      "qualite": 75,
+      "ber": 1.0,
+      "psnr": 39.02,
+      "survie": false,
+      "message_extrait": null
+    },
+    {
+      "qualite": 50,
+      "ber": 1.0,
+      "psnr": 36.95,
+      "survie": false,
+      "message_extrait": null
+    },
+    {
+      "qualite": 25,
+      "ber": 1.0,
+      "psnr": 34.86,
+      "survie": false,
+      "message_extrait": null
+    },
+    {
+      "qualite": 10,
+      "ber": 1.0,
+      "psnr": 31.39,
+      "survie": false,
+      "message_extrait": null
+    }
+  ],
+  "attaque_spoofing": {
+    "reel": [
+      123.41,
+      113.65,
+      113.34,
+      112.58,
+      69.78,
+      71.42,
+      69.37,
+      67.95,
+      68.54,
+      70.11
+    ],
+    "photo": [
+      71.61,
+      70.57,
+      70.72,
+      69.77,
+      74.01,
+      76.84,
+      74.47,
+      75.63,
+      72.51,
+      72.29
+    ],
+    "taux_succes_attaque": 100.0
+  },
+  "attaque_bruit": {
+    "tatouage": [
+      {
+        "sigma": 2,
+        "ber": 1.0,
+        "psnr": 41.77,
+        "survie": false
+      },
+      {
+        "sigma": 5,
+        "ber": 1.0,
+        "psnr": 34.15,
+        "survie": false
+      },
+      {
+        "sigma": 10,
+        "ber": 1.0,
+        "psnr": 28.36,
+        "survie": false
+      },
+      {
+        "sigma": 20,
+        "ber": 1.0,
+        "psnr": 22.71,
+        "survie": false
+      },
+      {
+        "sigma": 30,
+        "ber": 1.0,
+        "psnr": 19.49,
+        "survie": false
+      },
+      {
+        "sigma": 50,
+        "ber": 1.0,
+        "psnr": 15.57,
+        "survie": false
+      }
+    ],
+    "reconnaissance": [
+      {
+        "sigma": 2,
+        "score": 120.39,
+        "decision": "inconnu",
+        "delta_score": 30.17
+      },
+      {
+        "sigma": 5,
+        "score": 136.25,
+        "decision": "inconnu",
+        "delta_score": 46.02
+      },
+      {
+        "sigma": 10,
+        "score": 140.25,
+        "decision": "inconnu",
+        "delta_score": 50.03
+      },
+      {
+        "sigma": 20,
+        "score": 141.23,
+        "decision": "inconnu",
+        "delta_score": 51.01
+      },
+      {
+        "sigma": 30,
+        "score": 142.75,
+        "decision": "inconnu",
+        "delta_score": 52.53
+      },
+      {
+        "sigma": 50,
+        "score": 145.85,
+        "decision": "inconnu",
+        "delta_score": 55.63
+      }
+    ]
+  }
+}

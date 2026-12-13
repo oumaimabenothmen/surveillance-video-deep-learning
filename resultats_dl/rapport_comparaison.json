@@ -1,0 +1,425 @@
+{
+  "date": "2026-11-30 00:15:32",
+  "reconnaissance": {
+    "LBPH (ancien)": {
+      "EER_pct": 2.5,
+      "seuil": -72.191,
+      "identification_pct": 100.0,
+      "nb_tests_autorises": 40,
+      "nb_tests_inconnus": 40,
+      "scores_autorises": [
+        -35.7808,
+        -29.1273,
+        -59.5829,
+        -47.84,
+        -47.5948,
+        -53.8581,
+        -41.3383,
+        -37.9636,
+        -33.0481,
+        -75.1026,
+        -45.3597,
+        -49.6308,
+        -59.78,
+        -55.8658,
+        -56.5183,
+        -55.617,
+        -52.2571,
+        -55.403,
+        -49.4461,
+        -43.9739,
+        -34.6324,
+        -47.425,
+        -32.1312,
+        -30.9352,
+        -28.3981,
+        -30.9829,
+        -28.772,
+        -35.9717,
+        -32.3939,
+        -29.9221,
+        -32.4086,
+        -23.5769,
+        -26.6842,
+        -32.0355,
+        -27.0012,
+        -29.2481,
+        -26.7999,
+        -31.6299,
+        -35.1218,
+        -31.5086
+      ],
+      "scores_inconnus": [
+        -87.1792,
+        -89.0055,
+        -97.7171,
+        -94.0333,
+        -90.6728,
+        -72.1906,
+        -78.3243,
+        -92.0766,
+        -91.715,
+        -77.0331,
+        -83.8344,
+        -85.687,
+        -86.5233,
+        -103.3442,
+        -89.0885,
+        -96.1538,
+        -90.4211,
+        -92.4976,
+        -89.2216,
+        -84.8144,
+        -83.1704,
+        -82.7467,
+        -77.0021,
+        -77.6867,
+        -83.8998,
+        -75.4234,
+        -75.0325,
+        -85.1912,
+        -83.0765,
+        -80.8423,
+        -85.3774,
+        -81.0185,
+        -82.1241,
+        -79.525,
+        -83.4075,
+        -78.8035,
+        -77.5047,
+        -78.1447,
+        -73.8347,
+        -75.9277
+      ]
+    },
+    "CNN SFace (nouveau)": {
+      "EER_pct": 7.5,
+      "seuil": 0.627,
+      "identification_pct": 100.0,
+      "nb_tests_autorises": 40,
+      "nb_tests_inconnus": 40,
+      "scores_autorises": [
+        0.8493,
+        0.8689,
+        0.6558,
+        0.5386,
+        0.7916,
+        0.797,
+        0.6687,
+        0.8067,
+        0.8242,
+        0.5593,
+        0.7573,
+        0.6704,
+        0.4571,
+        0.787,
+        0.8167,
+        0.7668,
+        0.7931,
+        0.7708,
+        0.7683,
+        0.7658,
+        0.8122,
+        0.6944,
+        0.8535,
+        0.8572,
+        0.7366,
+        0.8472,
+        0.8774,
+        0.8477,
+        0.8619,
+        0.8725,
+        0.8538,
+        0.9297,
+        0.9068,
+        0.9271,
+        0.905,
+        0.9365,
+        0.9319,
+        0.9063,
+        0.9013,
+        0.9026
+      ],
+      "scores_inconnus": [
+        0.5669,
+        0.5628,
+        0.4862,
+        0.329,
+        0.4988,
+        0.6983,
+        0.5031,
+        0.627,
+        0.6571,
+        0.4703,
+        0.4025,
+        0.3679,
+        0.2745,
+        0.4905,
+        0.4962,
+        0.4622,
+        0.4741,
+        0.4882,
+        0.4454,
+        0.4813,
+        0.303,
+        0.2542,
+        0.3189,
+        0.3272,
+        0.2475,
+        0.3216,
+        0.3345,
+        0.3767,
+        0.3541,
+        0.3301,
+        0.4209,
+        0.4236,
+        0.455,
+        0.384,
+        0.4478,
+        0.4394,
+        0.429,
+        0.3903,
+        0.3947,
+        0.4175
+      ]
+    },
+    "conditions": {
+      "normale": {
+        "LBPH (ancien)": {
+          "EER_pct": 2.5,
+          "seuil": -72.191,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        },
+        "CNN SFace (nouveau)": {
+          "EER_pct": 7.5,
+          "seuil": 0.627,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        }
+      },
+      "sombre (x0.4)": {
+        "LBPH (ancien)": {
+          "EER_pct": 5.0,
+          "seuil": -81.757,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        },
+        "CNN SFace (nouveau)": {
+          "EER_pct": 7.5,
+          "seuil": 0.622,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        }
+      },
+      "surexposée (+70)": {
+        "LBPH (ancien)": {
+          "EER_pct": 22.5,
+          "seuil": -82.48,
+          "identification_pct": 97.5,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        },
+        "CNN SFace (nouveau)": {
+          "EER_pct": 12.5,
+          "seuil": 0.576,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        }
+      },
+      "floue (7x7)": {
+        "LBPH (ancien)": {
+          "EER_pct": 2.5,
+          "seuil": -92.412,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        },
+        "CNN SFace (nouveau)": {
+          "EER_pct": 7.5,
+          "seuil": 0.599,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        }
+      },
+      "bruitée (σ=15)": {
+        "LBPH (ancien)": {
+          "EER_pct": 17.5,
+          "seuil": -86.234,
+          "identification_pct": 75.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        },
+        "CNN SFace (nouveau)": {
+          "EER_pct": 25.0,
+          "seuil": 0.466,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        }
+      },
+      "JPEG q15": {
+        "LBPH (ancien)": {
+          "EER_pct": 15.0,
+          "seuil": -95.296,
+          "identification_pct": 97.5,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        },
+        "CNN SFace (nouveau)": {
+          "EER_pct": 7.5,
+          "seuil": 0.529,
+          "identification_pct": 100.0,
+          "nb_tests_autorises": 40,
+          "nb_tests_inconnus": 40
+        }
+      }
+    }
+  },
+  "tatouage": {
+    "nb_images": 30,
+    "PSNR_LSB": 93.08,
+    "PSNR_DL": 29.32,
+    "attaques": [
+      {
+        "attaque": "aucune",
+        "BER_LSB_pct": 0.0,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 100.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "JPEG q95",
+        "BER_LSB_pct": 48.75,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "JPEG q90",
+        "BER_LSB_pct": 52.4,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "JPEG q75",
+        "BER_LSB_pct": 50.94,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "JPEG q50",
+        "BER_LSB_pct": 50.31,
+        "BER_DL_pct": 1.15,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 86.7
+      },
+      {
+        "attaque": "JPEG q25",
+        "BER_LSB_pct": 49.9,
+        "BER_DL_pct": 7.71,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 50.0
+      },
+      {
+        "attaque": "JPEG q10",
+        "BER_LSB_pct": 52.5,
+        "BER_DL_pct": 26.46,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 0.0
+      },
+      {
+        "attaque": "bruit σ=2",
+        "BER_LSB_pct": 34.27,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "bruit σ=5",
+        "BER_LSB_pct": 53.02,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "bruit σ=10",
+        "BER_LSB_pct": 37.4,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "bruit σ=20",
+        "BER_LSB_pct": 52.81,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "bruit σ=30",
+        "BER_LSB_pct": 63.96,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "bruit σ=50",
+        "BER_LSB_pct": 44.48,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "flou 3x3",
+        "BER_LSB_pct": 49.17,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "flou 5x5",
+        "BER_LSB_pct": 49.58,
+        "BER_DL_pct": 0.21,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 96.7
+      },
+      {
+        "attaque": "redim. 75 %",
+        "BER_LSB_pct": 45.62,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "redim. 50 %",
+        "BER_LSB_pct": 51.15,
+        "BER_DL_pct": 0.62,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 90.0
+      },
+      {
+        "attaque": "luminosité +20",
+        "BER_LSB_pct": 0.42,
+        "BER_DL_pct": 0.0,
+        "lecture_ok_LSB_pct": 96.7,
+        "lecture_ok_DL_pct": 100.0
+      },
+      {
+        "attaque": "WhatsApp (½ taille + JPEG 70)",
+        "BER_LSB_pct": 49.06,
+        "BER_DL_pct": 20.42,
+        "lecture_ok_LSB_pct": 0.0,
+        "lecture_ok_DL_pct": 3.3
+      }
+    ]
+  }
+}
